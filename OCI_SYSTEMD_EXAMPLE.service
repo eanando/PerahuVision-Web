@@ -1,0 +1,16 @@
+[Unit]
+Description=PerahuVision FastAPI Web App
+After=network.target
+
+[Service]
+Type=simple
+User=ubuntu
+WorkingDirectory=/home/ubuntu/PerahuVision_Web_Free
+Environment=PYTHONUNBUFFERED=1
+Environment=PERAHUVISION_DEVICE=cpu
+ExecStart=/home/ubuntu/PerahuVision_Web_Free/.venv/bin/uvicorn server:app --host 0.0.0.0 --port 7860
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

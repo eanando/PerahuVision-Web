@@ -1,0 +1,23 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.cache/
+*.log
+cloudflared.exe
+*.pt
+*.pth
+*.ckpt
+# Cloudflare executable
+cloudflared*
+
+# Python cache
+__pycache__/
+*.pyc
+.venv/
+
+# Model weights and cache
+*.pt
+*.pth
+*.ckpt
+.cache/
