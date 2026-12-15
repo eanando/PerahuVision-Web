@@ -1,0 +1,3 @@
+﻿evaluation,model,prompt,accuracy,macro_f1,weighted_f1,correct,n,interpretation
+development_retrospective,ViT-L/14,E7,0.9189189,0.9196115,0.9190883,136,148,Retrospective; selected on same development set
+old_external_exploratory,ViT-L/14,E7,0.70,0.6777778,0.6777778,21,30,Exploratory only; not independent external test
